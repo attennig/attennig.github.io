@@ -1,0 +1,33 @@
+/* Remove default browser spacing everywhere */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Full-window dark page; no scrollbars */
+body {
+    background: #42835d;
+    overflow: hidden;
+    font-family: 'Courier New', monospace;
+    color: #9b0505;
+}
+
+/* Centers the visible canvas in the window, horizontally and vertically */
+#gameContainer {
+    display: flex;
+    height: 100vh;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Applied to every canvas created in Canvas.js.
+   Width, height and margin are set from JS (Canvas.resize). */
+.gameCanvas {
+    border: 16px solid #d606069c;
+    /* Keep scaled-up pixels sharp (second line is a fallback for other browsers) */
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    background: #633b3b;
+}
